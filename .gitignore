@@ -1,17 +1,17 @@
-# Banco de dados
+# Database files
 *.db
 
-# Logs
+# Log files
 *.txt
 
 # Generated output files
 Largest_banks_data.csv
 
-# Cache e ambientes
+# Python cache and virtual environments
 __pycache__/
 *.pyc
 venv/
 .env
 
-# Sistema
+# Operating system files
 .DS_Store
