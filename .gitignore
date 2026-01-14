@@ -1,0 +1,17 @@
+# Banco de dados
+*.db
+
+# Logs
+*.txt
+
+# Generated output files
+Largest_banks_data.csv
+
+# Cache e ambientes
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Sistema
+.DS_Store
